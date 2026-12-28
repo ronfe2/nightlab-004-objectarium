@@ -1,0 +1,50 @@
+{
+  "title": "Objectarium — A Museum of Little Things",
+  "subtitle": "NightLab 004 · single-image → collectible 3D object (all meshes are real FLiTo 1-step reconstructions)",
+  "items": [
+    {
+      "id": "NL5-10-S15",
+      "title": "Whale & Lighthouse",
+      "subtitle": "Neon design · structural repair candidate S1.5 (90 mm)",
+      "source": "Neon (Gemini image gen)",
+      "design": "A · free-form",
+      "glb": "assets/items/NL5-10_S15_90.glb",
+      "input": "assets/inputs/NL5-10_input.jpg",
+      "thumb": "assets/thumbs/NL5-10.jpg",
+      "stats": {"faces": 552554, "verts": 276205, "note": "R0 → R1 (clean) → S1 → S1.5: boolean-unioned sleeve + blended base, 3 components, watertight."}
+    },
+    {
+      "id": "NL5-06-R1",
+      "title": "Whale & Lighthouse",
+      "subtitle": "GPT design · cleaned mesh R1 (100 mm)",
+      "source": "GPT (image generation)",
+      "design": "A · free-form",
+      "glb": "assets/items/NL5-06_GPT_D03A_R1.glb",
+      "input": "assets/inputs/NL5-06_input.png",
+      "thumb": "assets/thumbs/NL5-06.jpg",
+      "stats": {"faces": 741824, "verts": 370184, "note": "Same prompt as the Neon design, different image generator. R1 = winding fixed + 171 flat decal sheets removed."}
+    },
+    {
+      "id": "NL5-01",
+      "title": "Fox Cub with Paper Boat",
+      "subtitle": "GPT design · original reconstruction",
+      "source": "GPT (image generation)",
+      "design": "A · free-form",
+      "glb": "assets/items/NL5-01_GPT_D01A.glb",
+      "input": "assets/inputs/NL5-01_input.png",
+      "thumb": "assets/thumbs/NL5-01.jpg",
+      "stats": {"faces": 752686, "verts": 375844, "note": "Free-form pose: one paw lifted, paper boat held up, water splash. Fine parts detach into separate shells."}
+    },
+    {
+      "id": "NL5-09",
+      "title": "Fox Cub with Paper Boat",
+      "subtitle": "Neon design · original reconstruction",
+      "source": "Neon (Gemini image gen)",
+      "design": "A · free-form",
+      "glb": "assets/items/NL5-09_NEON_D01A.glb",
+      "input": "assets/inputs/NL5-09_input.jpg",
+      "thumb": "assets/thumbs/NL5-09.jpg",
+      "stats": {"faces": 644808, "verts": 322724, "note": "Neon counterpart of the same prompt; this is one of the two meshes in the 12-item set that came out watertight."}
+    }
+  ]
+}

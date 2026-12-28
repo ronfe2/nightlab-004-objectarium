@@ -1,0 +1,29 @@
+# local runtime / private data — never commit
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# model weights & third-party source trees (install separately)
+ml-flito/
+weights/
+models/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# large intermediate data
+*.ply
+*.spz
+*.npz
+*.npy
+*.log
+*.gcode
+runs/
+out/
+tmp/
+phase*/
