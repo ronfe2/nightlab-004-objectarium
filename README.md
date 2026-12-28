@@ -228,3 +228,19 @@ supplier quote & pre-check → decide on the first sample → physical acceptanc
 
 Project code, docs and generated assets: **MIT** (see `LICENSE`). Third-party components remain under
 their own licences (`THIRD_PARTY_NOTICES.md`). No model weights are distributed here.
+
+<!-- nightlab:begin -->
+
+---
+
+![夜航 NightLab](assets/NightLab-banner.png)
+
+**夜航是我留给好奇心的周末。**
+
+我会挑一个自己真想弄明白的问题，趁周末夜里有几个小时空闲，和 AI 一起做出一个能亲手试试的东西。尽量在自己的电脑上跑，自己做第一个用户。收工时，把做出来的东西、踩过的坑和没想明白的地方一起放在这里。
+
+选题只凭兴致。要是你也好奇，欢迎上船。
+
+[001 · PlayerScope](https://github.com/ronfe2/nightlab-001-playerscope)　·　[002 · Chunk Reflex](https://github.com/ronfe2/nightlab-002-chunk-reflex)　·　[003 · MoodFM](https://github.com/ronfe2/nightlab-003-moodfm)　·　[004 · Objectarium](https://github.com/ronfe2/nightlab-004-objectarium)
+
+<!-- nightlab:end -->
